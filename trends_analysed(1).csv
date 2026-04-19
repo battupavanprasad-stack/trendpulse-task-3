@@ -1,0 +1,23 @@
+post_id,title,category,score,num_comments,author,collected_at,engagement,is_popular
+47753472,Nothing Ever Happens: Polymarket bot that always buys No on non-sports markets,sports,177,60,m-hodges,2026-04-13 23:18:08.488572,0.33707865168539325,False
+47753689,Building a CLI for All of Cloudflare,technology,102,30,soheilpro,2026-04-13 23:18:11.321260,0.2912621359223301,False
+47750872,Servo is now available on crates.io,technology,284,91,ffin,2026-04-13 23:18:12.751144,0.3192982456140351,True
+47752466,MEMS Array Chip Can Project Video the Size of a Grain of Sand,technology,33,7,bookofjoe,2026-04-13 23:18:18.069100,0.20588235294117646,False
+47751621,Initial mainline video capture and camera support for Rockchip RK3588,technology,40,11,mfilion,2026-04-13 23:18:20.830970,0.2682926829268293,False
+47750821,Michigan 'digital age' bills pulled after privacy concerns raised,technology,146,75,iamnothere,2026-04-13 23:18:25.090833,0.5102040816326531,False
+47748064,The economics of software teams: Why most engineering orgs are flying blind,technology,351,203,kiyanwang,2026-04-13 23:18:26.632170,0.5767045454545454,True
+47754002,Missouri town fires half its city council over data center deal,technology,63,57,impish9208,2026-04-13 23:18:35.172131,0.890625,False
+47742200,Show HN: boringBar – a taskbar-style dock replacement for macOS,entertainment,466,265,a-ve,2026-04-13 23:18:38.033730,0.5674518201284796,True
+47719490,I gave every train in New York an instrument,technology,364,70,joshuawolk,2026-04-13 23:18:42.237788,0.1917808219178082,True
+47744255,I ran Gemma 4 as a local model in Codex CLI,technology,199,87,dvaughan,2026-04-13 23:18:43.670492,0.435,False
+47738978,"We have a 99% email reputation, but Gmail disagrees",technology,334,286,em-bee,2026-04-13 23:18:46.432342,0.8537313432835821,True
+47738883,Tell HN: Docker pull fails in Spain due to football Cloudflare block,technology,1077,393,littlecranky67,2026-04-13 23:18:48.470266,0.3645640074211503,True
+47749674,Show HN: I built a social media management tool in 3 weeks with Claude and Codex,technology,161,110,JanSchu,2026-04-13 23:18:49.922508,0.6790123456790124,False
+47753643,Claude.ai down,technology,113,107,rob,2026-04-13 23:18:51.281456,0.9385964912280702,False
+47733217,Exploiting the most prominent AI agent benchmarks,technology,560,136,Anon84,2026-04-13 23:18:52.619170,0.24242424242424243,True
+47739174,Show HN: Oberon System 3 runs natively on Raspberry Pi 3 (with ready SD card),entertainment,226,77,Rochus,2026-04-13 23:18:54.019748,0.3392070484581498,False
+47747017,"Apple's accidental moat: How the ""AI Loser"" may end up winning",technology,367,328,walterbell,2026-04-13 23:18:55.418476,0.8913043478260869,True
+47750259,Point Cloud Allemansrätten,technology,32,4,ColinWright,2026-04-13 23:18:58.230724,0.12121212121212122,False
+47741460,How long-distance couples use digital games to facilitate intimacy (2025),sports,120,37,radeeyate,2026-04-13 23:19:08.136602,0.30578512396694213,False
+47749222,"Caffeine, cocaine, and painkillers detected in sharks from The Bahamas",technology,64,49,LostMyLogin,2026-04-13 23:19:15.311283,0.7538461538461538,False
+47749295,Show HN: Equirect – a Rust VR video player,sports,8,1,greggman65,2026-04-13 23:19:18.072716,0.1111111111111111,False
